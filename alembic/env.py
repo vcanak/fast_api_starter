@@ -11,19 +11,17 @@ from __future__ import annotations
 import asyncio
 from logging.config import fileConfig
 
-from sqlalchemy import pool
-from sqlalchemy.engine import Connection
-from sqlalchemy.ext.asyncio import async_engine_from_config
-
+# Importing the models package registers every ORM model on ``Base.metadata``
+# so that ``--autogenerate`` can detect them.
+import app.models
 from alembic import context
 
 # Import application settings (connection URL) and the declarative metadata.
 from app.core.config import settings
 from app.db.base import Base
-
-# Importing the models package registers every ORM model on ``Base.metadata``
-# so that ``--autogenerate`` can detect them.
-import app.models  # noqa: F401
+from sqlalchemy import pool
+from sqlalchemy.engine import Connection
+from sqlalchemy.ext.asyncio import async_engine_from_config
 
 # Alembic Config object, providing access to values within alembic.ini.
 config = context.config
