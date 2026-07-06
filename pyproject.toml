@@ -40,8 +40,8 @@ dev = [
     "pytest-cov>=7.1.0",
     "httpx>=0.28.1",
     "asgi-lifespan>=2.1.0",
-    "faker>=40.23.0",
-    "ruff>=0.15.18",
+    "faker>=40.28.1",
+    "ruff>=0.15.20",
     "mypy>=2.1.0",
     "pre-commit>=4.6.0",
 ]
