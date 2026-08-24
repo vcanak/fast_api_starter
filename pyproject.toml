@@ -14,7 +14,7 @@ keywords = ["fastapi", "starter", "postgresql", "redis", "celery", "jwt"]
 
 dependencies = [
     "fastapi>=0.138.0",
-    "uvicorn[standard]>=0.49.0",
+    "uvicorn[standard]>=0.52.4",
     "gunicorn>=26.0.0",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.14.2",
